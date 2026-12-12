@@ -1,5 +1,7 @@
 # Best Hood Ever Made… Tribute
 
+![Best Hood Ever Made… Tribute banner](images/tribute-banner.jpg)
+
 A one-piece fit prototype for the Elegoo Centauri Carbon 1. The current [hood STL](CC1-Hood-Smooth-Interior.stl) combines the flush riser base with a smooth-walled hood and an internal CANVAS mount. The old PTFE slot in the base is closed. The solid mounting plate has three holes and an open passage above it.
 
 ## Fit tests
